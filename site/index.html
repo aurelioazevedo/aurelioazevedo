@@ -34,7 +34,7 @@
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Newsreader:ital,opsz,wght@0,6..72,300;0,6..72,400;1,6..72,300;1,6..72,400&family=Manrope:wght@400;500;600;700&display=swap">
   <link rel="preload" as="image" href="images/aurelio-hero-v2-684.webp" imagesrcset="images/aurelio-hero-v2-480.webp 480w, images/aurelio-hero-v2-684.webp 684w, images/aurelio-hero-v2-1062.webp 1062w" imagesizes="(min-width: 1024px) 34vw, 80vw" fetchpriority="high">
-  <link rel="stylesheet" href="css/styles.css?v=20261104j">
+  <link rel="stylesheet" href="css/styles.css?v=20261127a">
   <script>document.documentElement.classList.add('js')</script>
 
   <script type="application/ld+json">
@@ -115,11 +115,12 @@
           <li><a class="nav__link" href="#abordagem">Abordagem</a></li>
           <li><a class="nav__link" href="#sobre">Sobre Mim</a></li>
           <li><a class="nav__link" href="#atendimento">Atendimento</a></li>
+          <li><a class="nav__link" href="#agendar">Agendar on-line</a></li>
           <li><a class="nav__link" href="#duvidas">Dúvidas</a></li>
           <li><a class="nav__link" href="#contato">Contato</a></li>
         </ul>
       </nav>
-      <a class="btn btn--sm btn--ink header__cta" href="https://wa.me/5562982358500" target="_blank" rel="noopener">Agendar</a>
+      <a class="btn btn--sm btn--ink header__cta" href="#agendar">Agendar</a>
       <button class="menu-toggle" type="button" aria-expanded="false" aria-controls="menu" data-menu-toggle>
         <span class="sr-only">Abrir menu</span>
         <span class="menu-toggle__bars" aria-hidden="true"></span>
@@ -136,11 +137,12 @@
         <li><a href="#abordagem"><span>03</span>Abordagem</a></li>
         <li><a href="#sobre"><span>04</span>Sobre Mim</a></li>
         <li><a href="#atendimento"><span>05</span>Atendimento</a></li>
-        <li><a href="#duvidas"><span>06</span>Dúvidas</a></li>
-        <li><a href="#contato"><span>07</span>Contato</a></li>
+        <li><a href="#agendar"><span>06</span>Agendar on-line</a></li>
+        <li><a href="#duvidas"><span>07</span>Dúvidas</a></li>
+        <li><a href="#contato"><span>08</span>Contato</a></li>
       </ol>
       <div class="menu__foot">
-        <a class="btn btn--light" href="https://wa.me/5562982358500" target="_blank" rel="noopener">Agendar atendimento <svg class="btn__icon" aria-hidden="true"><use href="#i-arrow"/></svg></a>
+        <a class="btn btn--light" href="#agendar">Agendar on-line <svg class="btn__icon" aria-hidden="true"><use href="#i-arrow"/></svg></a>
         <p>Psicólogo e Hipnoterapeuta · CRP 09/9699<br>Goiânia — GO e online</p>
       </div>
     </div>
@@ -171,7 +173,7 @@
             <p>A psicoterapia é um espaço de acolhimento, escuta e construção de novas possibilidades — sem julgamentos e respeitando o seu tempo.</p>
           </div>
           <div class="hero__actions">
-            <a class="btn btn--light" href="https://wa.me/5562982358500" target="_blank" rel="noopener">Agendar atendimento <svg class="btn__icon" aria-hidden="true"><use href="#i-arrow"/></svg></a>
+            <a class="btn btn--light" href="#agendar">Ver horários e agendar <svg class="btn__icon" aria-hidden="true"><use href="#i-arrow"/></svg></a>
             <a class="link-cta" href="#psicoterapia">Conheça meu trabalho</a>
           </div>
         </div>
@@ -426,12 +428,33 @@
           </article>
         </div>
         <div class="modes__cta" data-reveal>
-          <a class="btn btn--ink" href="https://wa.me/5562982358500" target="_blank" rel="noopener">Agendar minha sessão <svg class="btn__icon" aria-hidden="true"><use href="#i-arrow"/></svg></a>
+          <a class="btn btn--ink" href="#agendar">Escolher meu horário <svg class="btn__icon" aria-hidden="true"><use href="#i-arrow"/></svg></a>
         </div>
       </div>
     </section>
 
-    <!-- 09 Sobre -->
+    <!-- 09 Agendamento on-line (Mentez) -->
+    <section class="section booking" id="agendar" aria-labelledby="booking-title">
+      <div class="container booking__grid">
+        <div class="booking__intro">
+          <p class="eyebrow" data-reveal><span class="eyebrow__num">09</span>Agendamento on-line</p>
+          <h2 class="h2" id="booking-title" data-split>Escolha o seu <em>horário</em></h2>
+          <p class="booking__lead" data-reveal>Veja os horários livres da agenda e reserve sua sessão em menos de um minuto, presencial em Goiânia ou online. A confirmação chega no seu WhatsApp.</p>
+          <ol class="booking__steps" data-reveal>
+            <li><span>01</span>Escolha presencial ou online, o dia e o horário</li>
+            <li><span>02</span>Informe seu nome e WhatsApp</li>
+            <li><span>03</span>Confirme com o código que chega no WhatsApp</li>
+          </ol>
+          <p class="booking__alt" data-reveal>Prefere conversar antes? <a class="link" href="https://wa.me/5562982358500" target="_blank" rel="noopener">Fale pelo WhatsApp</a>.</p>
+          <p class="booking__safe" data-reveal>Seus dados são protegidos, conforme a LGPD.</p>
+        </div>
+        <div class="booking__panel" data-mentez-agendar data-cor="#8A6E45">
+          <p class="booking__fallback"><a class="btn btn--ink" href="https://aurelio.mentez.com.br/agendar" target="_blank" rel="noopener">Ver horários disponíveis <svg class="btn__icon" aria-hidden="true"><use href="#i-arrow"/></svg></a></p>
+        </div>
+      </div>
+    </section>
+
+    <!-- 10 Sobre -->
     <section class="section about" id="sobre" aria-labelledby="about-title">
       <div class="container about__grid">
         <figure class="about__media">
@@ -441,7 +464,7 @@
           <figcaption class="about__crp">CRP 09/9699</figcaption>
         </figure>
         <div class="about__copy">
-          <p class="eyebrow" data-reveal><span class="eyebrow__num">09</span>Sobre mim</p>
+          <p class="eyebrow" data-reveal><span class="eyebrow__num">10</span>Sobre mim</p>
           <h2 class="h2" id="about-title" data-split>Sobre Aurélio Azevedo</h2>
           <p class="about__role" data-reveal><em>Psicólogo e Hipnoterapeuta</em></p>
           <div class="about__text" data-reveal>
@@ -471,7 +494,7 @@
       <div class="container">
         <header class="reviews__head">
           <div>
-            <p class="eyebrow" data-reveal><span class="eyebrow__num">10</span>Depoimentos</p>
+            <p class="eyebrow" data-reveal><span class="eyebrow__num">11</span>Depoimentos</p>
             <h2 class="h2" id="reviews-title" data-split>Avaliações no Google</h2>
           </div>
           <a class="reviews__score" href="https://share.google/pEyQNWGRi1PYcamzV" target="_blank" rel="noopener" data-reveal>
@@ -529,7 +552,7 @@
     <section class="section invest theme-graphite" id="investimento" aria-labelledby="invest-title">
       <div class="container invest__grid">
         <div class="invest__head">
-          <p class="eyebrow" data-reveal><span class="eyebrow__num">11</span>Investimento</p>
+          <p class="eyebrow" data-reveal><span class="eyebrow__num">12</span>Investimento</p>
           <h2 class="h2" id="invest-title" data-split>Psicoterapia é um investimento em você</h2>
         </div>
         <div class="invest__body">
@@ -549,7 +572,7 @@
     <section class="section faq" id="duvidas" aria-labelledby="faq-title">
       <div class="container faq__grid">
         <header class="faq__head">
-          <p class="eyebrow" data-reveal><span class="eyebrow__num">12</span>Dúvidas</p>
+          <p class="eyebrow" data-reveal><span class="eyebrow__num">13</span>Dúvidas</p>
           <h2 class="h2" id="faq-title" data-split>Perguntas frequentes</h2>
           <p class="faq__help" data-reveal>Não encontrou o que procurava? <a class="link" href="https://wa.me/5562982358500" target="_blank" rel="noopener">Converse pelo WhatsApp</a>.</p>
         </header>
@@ -589,7 +612,7 @@
         <circle cx="100" cy="1" r="1.1" fill="currentColor"/>
       </svg>
       <div class="container final__inner">
-        <p class="eyebrow" data-reveal><span class="eyebrow__num">13</span>Primeiro passo</p>
+        <p class="eyebrow" data-reveal><span class="eyebrow__num">14</span>Primeiro passo</p>
         <h2 class="final__title" id="final-title" data-split>Você não precisa ter todas as respostas agora.</h2>
         <div class="final__grid">
           <div class="final__text" data-reveal>
@@ -599,7 +622,7 @@
           </div>
           <div class="final__action" data-reveal>
             <p class="final__talk"><em>Vamos conversar.</em></p>
-            <a class="btn btn--light btn--lg" href="https://wa.me/5562982358500" target="_blank" rel="noopener">Agendar atendimento <svg class="btn__icon" aria-hidden="true"><use href="#i-arrow"/></svg></a>
+            <a class="btn btn--light btn--lg" href="#agendar">Agendar atendimento <svg class="btn__icon" aria-hidden="true"><use href="#i-arrow"/></svg></a>
           </div>
         </div>
       </div>
@@ -609,7 +632,7 @@
     <section class="contact theme-dark" id="contato" aria-labelledby="contact-title">
       <div class="container">
         <div class="contact__head">
-          <p class="eyebrow" data-reveal><span class="eyebrow__num">14</span>Contato</p>
+          <p class="eyebrow" data-reveal><span class="eyebrow__num">15</span>Contato</p>
           <h2 class="sr-only" id="contact-title">Contato</h2>
           <p class="contact__sub" data-reveal>Agende seu atendimento psicológico.</p>
         </div>
@@ -683,5 +706,7 @@
   </a>
 
   <script src="js/main.js?v=20261104j" defer></script>
+  <!-- Mentez: agenda on-line na seção #agendar; os links de WhatsApp passam a abrir o número escolhido na Mentez -->
+  <script src="https://aurelio.mentez.com.br/agendar/site.js" data-botao="nao" data-trocar="sim" async></script>
 </body>
 </html>

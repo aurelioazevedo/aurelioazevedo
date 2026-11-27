@@ -1431,3 +1431,33 @@ em { font-style: italic; }
   .menu.is-open { opacity: 1; }
   .menu__list a { transform: none; }
 }
+
+/* ---------- Agendamento on-line (Mentez) ---------- */
+.booking { background: var(--paper); border-top: 1px solid var(--line); }
+.booking__grid { display: grid; gap: clamp(2.5rem, 2rem + 3vw, 5rem); align-items: start; }
+@media (min-width: 1024px) {
+  .booking__grid { grid-template-columns: minmax(0, 5fr) minmax(0, 7fr); }
+  .booking__intro { position: sticky; top: calc(var(--header-h) + 2rem); }
+}
+.booking__intro .h2 { max-width: 11ch; }
+.booking__lead { margin: clamp(1.5rem, 1rem + 1vw, 2rem) 0 0; max-width: 34rem; font-size: var(--fs-lead); line-height: 1.6; color: var(--mute-ink); }
+.booking__steps { list-style: none; margin: 2rem 0 0; padding: 0; border-top: 1px solid var(--line-strong); max-width: 34rem; }
+.booking__steps li { display: flex; gap: 1.1rem; align-items: baseline; padding: 1rem 0; border-bottom: 1px solid var(--line); }
+.booking__steps span { font-family: var(--font-serif); font-style: italic; font-size: 1.125rem; color: var(--champagne-ink); flex: 0 0 auto; }
+.booking__alt { margin: 1.75rem 0 0; }
+.booking__alt .link { font-weight: 600; color: var(--ink); }
+.booking__safe { margin: .5rem 0 0; font-size: var(--fs-small); color: var(--mute-ink); }
+.booking__panel { min-width: 0; min-height: 26rem; }
+.booking__fallback { margin: 0; padding: 3rem 0; }
+/* a seção da Mentez entra aqui só com a agenda: os textos ficam com o site */
+.booking__panel .mzw-book { max-width: none; padding: 0; font-family: var(--font-sans); }
+.booking__panel .mzw-head, .booking__panel .mzw-steps, .booking__panel .mzw-trust { display: none; }
+.booking__panel .mzw-card { max-width: none; border-radius: var(--radius); border: 1px solid var(--line); box-shadow: 0 40px 80px -50px rgba(23, 23, 23, .45); padding: clamp(1rem, .6rem + 1.5vw, 2rem) clamp(.75rem, .4rem + 1.5vw, 2rem) .5rem; }
+.booking__panel .mzw-alt { justify-content: flex-start; font-size: var(--fs-small); }
+.booking__panel .mzw-alt > span, .booking__panel .mzw-alt .mzw-wa { display: none; }
+.booking__panel .mzw-alt a { color: var(--champagne-ink); }
+@media (max-width: 1023px) {
+  /* no celular, a agenda aparece logo depois do título */
+  .booking__steps, .booking__safe { display: none; }
+  .booking__lead { margin-top: 1.25rem; }
+}
